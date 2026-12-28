@@ -1,0 +1,1 @@
+Built-in video player, video previews in the grid, sorting, drag to select and to move between albums.

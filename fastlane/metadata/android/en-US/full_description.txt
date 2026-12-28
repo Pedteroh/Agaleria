@@ -1,0 +1,5 @@
+Agaleria is a photo and video gallery for Android, 100% offline: the app has no internet permission, no account, no ads and no tracking. It asks for access only to your photos and videos, never to all your files.
+
+Features: photo and video grid with pinch to change size, fullscreen swiping between photos, albums and collections (collections organize only inside the app, without touching your phone's folders), fixed Recents and Favorites, private album, trash bin, search by name, photo info with name and date editing, basic photo editor (crop, draw, rotate) and a Studio for editing videos.
+
+Nothing leaves the device: with no internet, your photos stay on your phone, and only on your phone.

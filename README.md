@@ -1,63 +1,63 @@
 <div align="center">
 
-<img src="logo.svg" width="120" alt="Logo da Agaleria">
+<img src="logo.svg" width="120" alt="Agaleria logo">
 
 # Agaleria
 
-**Galeria de fotos e vídeos para Android, 100% offline e sem rastreio.**
+**A photo and video gallery for Android — 100% offline and tracker-free.**
 
-![Licença GPL-3.0](https://img.shields.io/badge/licen%C3%A7a-GPL--3.0-blue)
+![License GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)
 ![Android](https://img.shields.io/badge/Android-8.0%2B-green)
-![Sem internet](https://img.shields.io/badge/sem%20internet-offline-orange)
-![Sem rastreio](https://img.shields.io/badge/sem%20rastreio-privacidade-brightgreen)
+![No internet](https://img.shields.io/badge/no%20internet-offline-orange)
+![No tracking](https://img.shields.io/badge/no%20tracking-privacy-brightgreen)
 
 </div>
 
 ---
 
-A **Agaleria** é uma galeria de fotos e vídeos para Android que funciona **sem internet**: o aplicativo não tem permissão de rede, não tem conta, não tem anúncios e não rastreia você. Ele pede acesso **só às suas fotos e vídeos**, nunca a todos os arquivos. Suas fotos ficam só no seu celular.
+**Agaleria** is a photo and video gallery for Android that works **without internet**: the app has no network permission, no account, no ads and no tracking. It asks for access **only to your photos and videos**, never to all your files. Your photos stay on your phone, and only on your phone.
 
-## ✨ Recursos
+## ✨ Features
 
-- 🖼️ Grade de fotos e vídeos, com pinça para mudar o tamanho das miniaturas
-- 👆 Tela cheia deslizando entre as fotos, com zoom de pinça e toque duplo
-- 📚 Álbuns e coleções — as coleções organizam só dentro do aplicativo, sem mexer nas pastas do celular
-- ⭐ Recentes e Favoritos sempre à mão
-- 🔐 Álbum privado para esconder fotos da galeria principal
-- 🗑️ Lixeira, para recuperar o que foi apagado sem querer
-- 🔎 Busca por nome de arquivo
-- ℹ️ Informações da foto, com edição de nome e data
-- ✏️ Editor básico de foto: corte, desenho e girar
-- 🎬 Estúdio para editar vídeos
+- 🖼️ Photo and video grid, with pinch to change thumbnail size
+- 👆 Fullscreen browsing by swiping between photos, with pinch zoom and double-tap zoom
+- 📚 Albums and collections — collections organize only inside the app, without touching your phone's folders
+- ⭐ Recents and Favorites always at hand
+- 🔐 Private album to hide photos from the main gallery
+- 🗑️ Trash bin, to recover what was deleted by accident
+- 🔎 Search by file name
+- ℹ️ Photo info, with name and date editing
+- ✏️ Basic photo editor: crop, draw and rotate
+- 🎬 Studio for editing videos
 
-## 🔒 Privacidade
+## 🔒 Privacy
 
-- **Sem permissão de INTERNET** no manifesto: o Android impede o aplicativo de acessar a rede.
-- Sem conta, sem anúncios, sem rastreio, sem coleta de dados.
-- Permissão só de fotos e vídeos: a Agaleria não enxerga o resto dos seus arquivos.
+- **No INTERNET permission** in the manifest: Android itself blocks the app from accessing the network.
+- No account, no ads, no tracking, no data collection.
+- Photo and video permission only: Agaleria cannot see the rest of your files.
 
-## 📲 Como instalar
+## 📲 How to install
 
-Por enquanto, a instalação é pelo APK por fora das lojas:
+For now, installation is via APK, outside the app stores:
 
-1. Baixe o APK mais recente na aba **Releases** deste repositório (versão atual: **v1.3**).
-2. Permita a instalação de aplicativos de fontes desconhecidas, se o Android pedir.
-3. Instale e conceda o acesso às fotos e vídeos quando o aplicativo pedir.
+1. Download the latest APK from the **Releases** tab of this repository (current version: **v1.3**).
+2. Allow installing apps from unknown sources if Android asks.
+3. Install it and grant access to your photos and videos when the app asks.
 
-> A publicação no F-Droid está nos planos. Quando entrar, a instalação e as atualizações serão por lá.
+> Publishing on F-Droid is planned. Once it's there, installs and updates will come from F-Droid.
 
-**SHA-256 do APK v1.3:** `214ab3aa2f045ff314b296c0444177f6a7a91e812022adda8e52b7b0fabeafcc`
+**SHA-256 of the v1.3 APK:** `214ab3aa2f045ff314b296c0444177f6a7a91e812022adda8e52b7b0fabeafcc`
 
-## 🛠️ Como compilar
+## 🛠️ How to build
 
-Requer **JDK 17** e **Android SDK** (platform 34). Com Gradle:
+Requires **JDK 17** and the **Android SDK** (platform 34). With Gradle:
 
 ```bash
 gradle assembleRelease
 ```
 
-O APK de release sai sem assinatura; assine com a sua chave para distribuir.
+The release APK comes out unsigned; sign it with your own key to distribute it.
 
-## 📄 Licença
+## 📄 License
 
-Este projeto é livre, sob a licença [GPL-3.0](LICENSE). Você pode usar, estudar, modificar e compartilhar, mantendo a mesma licença.
+This project is free software under the [GPL-3.0](LICENSE) license. You may use, study, modify and share it, keeping the same license.
