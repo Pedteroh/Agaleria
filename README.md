@@ -40,11 +40,13 @@ A **Agaleria** é uma galeria de fotos e vídeos para Android que funciona **sem
 
 Por enquanto, a instalação é pelo APK por fora das lojas:
 
-1. Baixe o APK mais recente.
+1. Baixe o APK mais recente na aba **Releases** deste repositório (versão atual: **v1.3**).
 2. Permita a instalação de aplicativos de fontes desconhecidas, se o Android pedir.
 3. Instale e conceda o acesso às fotos e vídeos quando o aplicativo pedir.
 
 > A publicação no F-Droid está nos planos. Quando entrar, a instalação e as atualizações serão por lá.
+
+**SHA-256 do APK v1.3:** `214ab3aa2f045ff314b296c0444177f6a7a91e812022adda8e52b7b0fabeafcc`
 
 ## 🛠️ Como compilar
 
