@@ -1,0 +1,24 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'br.com.pedro.agaleria'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'br.com.pedro.agaleria'
+        minSdk 26
+        targetSdk 34
+        versionCode 4
+        versionName '1.3'
+    }
+    sourceSets { main {
+        manifest.srcFile '../AndroidManifest.xml'
+        java.srcDirs = ['../src']
+        assets.srcDirs = ['../assets']
+        res.srcDirs = ['../res']
+    } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+dependencies {
+    // Sem dependências externas: só Android SDK.
+}

@@ -1,0 +1,1 @@
+Player de vídeo próprio, prévias de vídeo na grade, ordenação, arrastar para selecionar e para mover entre álbuns.

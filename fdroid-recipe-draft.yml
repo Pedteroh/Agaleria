@@ -1,0 +1,26 @@
+# Rascunho de receita para fdroiddata (metadata/br.com.pedro.agaleria.yml)
+# NÃO submeter sem resolver os pontos em FDROID.md.
+Categories:
+  - System
+License: GPL-3.0-only
+AuthorName: Pedro
+SourceCode: https://github.com/Pedteroh/agaleria
+IssueTracker: https://github.com/Pedteroh/agaleria/issues
+
+AutoName: Agaleria
+
+RepoType: git
+Repo: https://github.com/Pedteroh/agaleria.git
+
+Builds:
+  - versionName: '1.3'
+    versionCode: 4
+    commit: v1.3
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '1.3'
+CurrentVersionCode: 4
